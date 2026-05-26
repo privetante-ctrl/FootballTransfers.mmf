@@ -1,0 +1,389 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Узлы - Players" id="ZQFO4SjYn1uSKQdNJOeD">
+    <mxGraphModel dx="964" dy="629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" value="NODE TABLE: Players" vertex="1">
+          <mxGeometry height="40" width="300" x="450" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Эрлинг Холанд&#xa;ST / Норвегия" vertex="1">
+          <mxGeometry height="80" width="140" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Килиан Мбаппе&#xa;ST / Франция" vertex="1">
+          <mxGeometry height="80" width="140" x="190" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Винисиус Жуниор&#xa;LW / Бразилия" vertex="1">
+          <mxGeometry height="80" width="140" x="350" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Лионель Месси&#xa;CAM / Аргентина" vertex="1">
+          <mxGeometry height="80" width="140" x="510" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Гарри Кейн&#xa;ST / Англия" vertex="1">
+          <mxGeometry height="80" width="140" x="670" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Жуде Беллингем&#xa;CM / Англия" vertex="1">
+          <mxGeometry height="80" width="140" x="830" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Педри&#xa;CM / Испания" vertex="1">
+          <mxGeometry height="80" width="140" x="990" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Родри&#xa;CDM / Испания" vertex="1">
+          <mxGeometry height="80" width="140" x="30" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Фил Фоден&#xa;CAM / Англия" vertex="1">
+          <mxGeometry height="80" width="140" x="190" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Мартин Эдегор&#xa;CAM / Норвегия" vertex="1">
+          <mxGeometry height="80" width="140" x="350" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Вирджил ван Дейк&#xa;CB / Нидерланды" vertex="1">
+          <mxGeometry height="80" width="140" x="510" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Алессандро Бастони&#xa;CB / Италия" vertex="1">
+          <mxGeometry height="80" width="140" x="670" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Трент А.-Арнольд&#xa;RB / Англия" vertex="1">
+          <mxGeometry height="80" width="140" x="830" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p14" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Тибо Куртуа&#xa;GK / Бельгия" vertex="1">
+          <mxGeometry height="80" width="140" x="990" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="p15" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Алиссон Беккер&#xa;GK / Бразилия" vertex="1">
+          <mxGeometry height="80" width="140" x="560" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Узлы - Clubs и Agents" id="E0oBfPRlhu_EKwt5Q1-j">
+    <mxGraphModel dx="1134" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" value="Узлы: Clubs (зелёные) &amp;amp; Agents (жёлтые)" vertex="1">
+          <mxGeometry height="40" width="400" x="400" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Реал Мадрид" vertex="1">
+          <mxGeometry height="70" width="140" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Барселона" vertex="1">
+          <mxGeometry height="70" width="140" x="190" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Манчестер Сити" vertex="1">
+          <mxGeometry height="70" width="140" x="350" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Бавария Мюнхен" vertex="1">
+          <mxGeometry height="70" width="140" x="510" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Ливерпуль" vertex="1">
+          <mxGeometry height="70" width="140" x="670" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Арсенал" vertex="1">
+          <mxGeometry height="70" width="140" x="830" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Интер Милан" vertex="1">
+          <mxGeometry height="70" width="140" x="990" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Атлетико Мадрид" vertex="1">
+          <mxGeometry height="70" width="140" x="30" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Борусия Дортмунд" vertex="1">
+          <mxGeometry height="70" width="140" x="190" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Пари Сен-Жермен" vertex="1">
+          <mxGeometry height="70" width="140" x="350" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Аль-Хиляль" vertex="1">
+          <mxGeometry height="70" width="140" x="510" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Интер Майами" vertex="1">
+          <mxGeometry height="70" width="140" x="670" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Хорхе Мендес" vertex="1">
+          <mxGeometry height="60" width="140" x="30" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Джонатан Барнетт" vertex="1">
+          <mxGeometry height="60" width="140" x="190" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Пини Захави" vertex="1">
+          <mxGeometry height="60" width="140" x="350" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Фабиан Парратт" vertex="1">
+          <mxGeometry height="60" width="140" x="510" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Горан Блашич" vertex="1">
+          <mxGeometry height="60" width="140" x="670" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Иван Лалер" vertex="1">
+          <mxGeometry height="60" width="140" x="830" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Сами Хайос" vertex="1">
+          <mxGeometry height="60" width="140" x="990" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Педро Барилло" vertex="1">
+          <mxGeometry height="60" width="140" x="30" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Роб Дрейпер" vertex="1">
+          <mxGeometry height="60" width="140" x="190" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="a10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Луис Карраско" vertex="1">
+          <mxGeometry height="60" width="140" x="350" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Рёбра - Transfer и CurrentlyPlaysFor" id="cNsNMlHEspMCMZUmWUp0">
+    <mxGraphModel dx="876" dy="572" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" value="Ребра: Transfer (красные/оранжевые) и CurrentlyPlaysFor (зелёные)" vertex="1">
+          <mxGeometry height="40" width="600" x="500" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tp1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Эрлинг Холанд" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tp2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Килиан Мбаппе" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="tp3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Жуде Беллингем" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="tp4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Лионель Месси" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="tp5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Гарри Кейн" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="tp6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Мартин Эдегор" vertex="1">
+          <mxGeometry height="80" width="160" x="40" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="tc1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Манчестер Сити" vertex="1">
+          <mxGeometry height="80" width="180" x="1100" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tc2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Реал Мадрид" vertex="1">
+          <mxGeometry height="80" width="180" x="1100" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="tc3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Бавария Мюнхен" vertex="1">
+          <mxGeometry height="80" width="180" x="1100" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="tc4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Интер Майами" vertex="1">
+          <mxGeometry height="80" width="180" x="1100" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="tc5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Арсенал" vertex="1">
+          <mxGeometry height="80" width="180" x="1100" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="tc6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Боруссия Дортмунд" vertex="1">
+          <mxGeometry height="80" width="180" x="1100" y="900" as="geometry" />
+        </mxCell>
+        <mxCell id="tc7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ПСЖ" vertex="1">
+          <mxGeometry height="70" width="140" x="670" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="trans1" edge="1" parent="1" source="tp1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc1" value="Transfer&#xa;60M€ / 2022/23">
+          <mxGeometry relative="1" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="260" y="140" />
+              <mxPoint x="1040" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans2" edge="1" parent="1" source="tp2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc2" value="Transfer&#xa;0€ / свободный">
+          <mxGeometry relative="1" x="0.6686" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="490" y="290" />
+              <mxPoint x="490" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans2_old" edge="1" parent="1" source="tp2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc7" value="Transfer&#xa;145M€ / 2018/19">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="260" />
+              <mxPoint x="500" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans3" edge="1" parent="1" source="tp3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc2" value="Transfer&#xa;103M€ / 2023/24">
+          <mxGeometry relative="1" x="-0.0189" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="260" y="460" />
+              <mxPoint x="1040" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans4" edge="1" parent="1" source="tp4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc4" value="Transfer&#xa;0€ / свободный">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="620" />
+              <mxPoint x="1040" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans5" edge="1" parent="1" source="tp5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc3" value="Transfer&#xa;100M€ / 2023/24">
+          <mxGeometry relative="1" x="0.6393" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="260" y="780" />
+              <mxPoint x="1040" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans6_loan" edge="1" parent="1" source="tp6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff8000;dashed=1;fontColor=#cc6600;curved=1;" target="tc5" value="Аренда&#xa;2020/21">
+          <mxGeometry relative="1" x="-0.0566" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="260" y="940" />
+              <mxPoint x="1040" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="trans6_buy" edge="1" parent="1" source="tp6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#ff0000;fontColor=#cc0000;curved=1;" target="tc5" value="Transfer&#xa;35M€ / 2021/22">
+          <mxGeometry relative="1" x="0.1096" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="280" y="960" />
+              <mxPoint x="1040" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="curr1" edge="1" parent="1" source="tp1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#00cc00;fontColor=#008800;curved=1;" target="tc1" value="контракт до 2027&#xa;зп 375k">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="160" />
+              <mxPoint x="1000" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="curr2" edge="1" parent="1" source="tp2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#00cc00;fontColor=#008800;curved=1;" target="tc2" value="контракт до 2029&#xa;зп 500k">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="330" />
+              <mxPoint x="290" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="curr3" edge="1" parent="1" source="tp3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#00cc00;fontColor=#008800;curved=1;" value="контракт до 2029&#xa;зп 450k">
+          <mxGeometry relative="1" x="-0.0279" y="-10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="120" y="510" />
+              <mxPoint x="311" y="510" />
+              <mxPoint x="311" y="350" />
+            </Array>
+            <mxPoint x="200" y="490" as="sourcePoint" />
+            <mxPoint x="1122.7777136594002" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="curr4" edge="1" parent="1" source="tp4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#00cc00;fontColor=#008800;curved=1;" target="tc4" value="контракт до 2025&#xa;зп 150k">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="640" />
+              <mxPoint x="1000" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="curr5" edge="1" parent="1" source="tp5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#00cc00;fontColor=#008800;curved=1;" target="tc3" value="контракт до 2027&#xa;зп 300k">
+          <mxGeometry relative="1" x="0.4334" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="300" y="800" />
+              <mxPoint x="1000" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="curr6" edge="1" parent="1" source="tp6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#00cc00;fontColor=#008800;curved=1;" target="tc5" value="контракт до 2025&#xa;зп 200k">
+          <mxGeometry relative="1" x="0.1281" y="-30" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="280" y="960" />
+              <mxPoint x="1000" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Рёбра - Represents" id="OIa3w5dRO8F5OFLCX6ZH">
+    <mxGraphModel dx="964" dy="629" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1" value="Ребра: Represents (фиолетовые стрелки)" vertex="1">
+          <mxGeometry height="40" width="360" x="420" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ra1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Горан Блашич" vertex="1">
+          <mxGeometry height="60" width="130" x="40" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rp1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Эрлинг Холанд" vertex="1">
+          <mxGeometry height="60" width="130" x="300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="re1" edge="1" parent="1" source="ra1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp1" value="комиссия 5%&#xa;с 2016">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Хорхе Мендес" vertex="1">
+          <mxGeometry height="60" width="130" x="40" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="rp2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Килиан Мбаппе" vertex="1">
+          <mxGeometry height="60" width="130" x="300" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="re2" edge="1" parent="1" source="ra2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp2" value="комиссия 5%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Пини Захави" vertex="1">
+          <mxGeometry height="60" width="130" x="40" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="rp3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Жуде Беллингем" vertex="1">
+          <mxGeometry height="60" width="130" x="300" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="re3" edge="1" parent="1" source="ra3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp3" value="комиссия 4%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Фабиан Парратт" vertex="1">
+          <mxGeometry height="60" width="130" x="40" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="rp4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Лионель Месси" vertex="1">
+          <mxGeometry height="60" width="130" x="300" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="re4" edge="1" parent="1" source="ra4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp4" value="комиссия 3%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Сами Хайос" vertex="1">
+          <mxGeometry height="60" width="130" x="600" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rp5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Гарри Кейн" vertex="1">
+          <mxGeometry height="60" width="130" x="860" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="re5" edge="1" parent="1" source="ra5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp5" value="комиссия 5%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Иван Лалер" vertex="1">
+          <mxGeometry height="60" width="130" x="600" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="rp6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Педри" vertex="1">
+          <mxGeometry height="60" width="130" x="860" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="re6" edge="1" parent="1" source="ra6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp6" value="комиссия 4%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rp7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Родри" vertex="1">
+          <mxGeometry height="60" width="130" x="860" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="re7" edge="1" parent="1" source="ra6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp7" value="комиссия 4%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ra7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Луис Карраско" vertex="1">
+          <mxGeometry height="60" width="130" x="600" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="rp8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Мартин Эдегор" vertex="1">
+          <mxGeometry height="60" width="130" x="860" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="re8" edge="1" parent="1" source="ra7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;fillColor=none;strokeColor=#aa00aa;" target="rp8" value="комиссия 4%">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
